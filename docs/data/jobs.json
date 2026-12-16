@@ -1,7 +1,67 @@
 {
- "generated_at": "2026-12-16T01:45:43+00:00",
- "count": 1311,
+ "generated_at": "2026-12-16T16:30:54+00:00",
+ "count": 1316,
  "jobs": [
+  {
+   "id": "ec141af93187",
+   "company": "Samsara",
+   "group": "top",
+   "title": "Software Engineering Internship - London",
+   "location": "London - UK2",
+   "url": "https://www.samsara.com/company/careers/roles/8082093?gh_jid=8082093",
+   "posted": "2026-12-16",
+   "tags": [
+    "other"
+   ],
+   "via": "greenhouse",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  {
+   "id": "5aa24c67034d",
+   "company": "Salesforce",
+   "group": "top",
+   "title": "Summer 2027 Intern - Software Engineer",
+   "location": "2 Locations",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Summer-2027-Intern---Software-Engineer_JR337715",
+   "posted": null,
+   "tags": [
+    "other"
+   ],
+   "via": "workday",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  {
+   "id": "351a30dfc320",
+   "company": "Salesforce",
+   "group": "top",
+   "title": "Summer 2027 Intern - Finance Operations Associate",
+   "location": "2 Locations",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-2",
+   "posted": null,
+   "tags": [
+    "other"
+   ],
+   "via": "workday",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  {
+   "id": "64a25ab88d01",
+   "company": "Salesforce",
+   "group": "top",
+   "title": "Data Analyst Interns",
+   "location": "France - Paris",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/France---Paris/Data-Analyst-Interns_JR372193",
+   "posted": null,
+   "tags": [
+    "other"
+   ],
+   "via": "workday",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
   {
    "id": "24b4c3f128f1",
    "company": "Roblox",
@@ -184,6 +244,21 @@
    "last_seen": "2026-12-16"
   },
   {
+   "id": "77dfd7ee3bee",
+   "company": "JPMorgan Chase",
+   "group": "bank",
+   "title": "APAC Early Careers Servicing, Associate",
+   "location": "Hong Kong",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817766",
+   "posted": "2026-12-16",
+   "tags": [
+    "other"
+   ],
+   "via": "oracle_hcm",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  {
    "id": "febe85d3c691",
    "company": "IBM",
    "group": "top",
@@ -229,42 +304,57 @@
    "last_seen": "2026-12-16"
   },
   {
+   "id": "afaa1d4b8fe8",
+   "company": "IBM",
+   "group": "top",
+   "title": "P-TECH at IBM Summer Intern 2027 - P-TECH 535 (Rochester, MN)",
+   "location": "ROCHESTER, US",
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=148112",
+   "posted": null,
+   "tags": [
+    "other"
+   ],
+   "via": "ibm",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  {
+   "id": "fc48fcf1a365",
+   "company": "IBM",
+   "group": "top",
+   "title": "P-TECH at IBM Summer Intern 2027 - Durham School of Tech (Durham, NC)",
+   "location": "Multiple Cities",
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=148105",
+   "posted": null,
+   "tags": [
+    "other"
+   ],
+   "via": "ibm",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  {
+   "id": "c415c15cf8c2",
+   "company": "IBM",
+   "group": "top",
+   "title": "Masterthesis: AI-Driven Performance Analysis of Linux / KVM (f/m/x)",
+   "location": "Ehningen, DE",
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=139801",
+   "posted": null,
+   "tags": [
+    "ai"
+   ],
+   "via": "ibm",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  {
    "id": "cae2cb34cf64",
    "company": "IBM",
    "group": "top",
    "title": "Global Sales Incentives – Sales Plan Design, Segmentation & Analytics Intern 2027",
    "location": "Armonk, US",
    "url": "https://careers.ibm.com/careers/JobDetail?jobId=129911",
-   "posted": null,
-   "tags": [
-    "other"
-   ],
-   "via": "ibm",
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16"
-  },
-  {
-   "id": "2e38e1a18e0c",
-   "company": "IBM",
-   "group": "top",
-   "title": "Finance and Operations Intern - IBMP",
-   "location": "QUEZON CITY, PH",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=149077",
-   "posted": null,
-   "tags": [
-    "other"
-   ],
-   "via": "ibm",
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16"
-  },
-  {
-   "id": "8daa017b4b61",
-   "company": "IBM",
-   "group": "top",
-   "title": "Finance Operations Intern - IBS",
-   "location": "QUEZON CITY, PH",
-   "url": "https://careers.ibm.com/careers/JobDetail?jobId=149075",
    "posted": null,
    "tags": [
     "other"
@@ -334,6 +424,21 @@
    "last_seen": "2026-12-16"
   },
   {
+   "id": "321b100dfc3e",
+   "company": "Amazon",
+   "group": "top",
+   "title": "Operations Human Resources Partner Intern (6 Months) - 2027",
+   "location": "Dublin, IRL",
+   "url": "https://www.amazon.jobs/en/jobs/10560289/operations-human-resources-partner-intern-6-months-2027",
+   "posted": "September ",
+   "tags": [
+    "other"
+   ],
+   "via": "amazon",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  {
    "id": "07bf9d4087ec",
    "company": "Amazon",
    "group": "top",
@@ -379,6 +484,21 @@
    "last_seen": "2026-12-16"
   },
   {
+   "id": "e633f5641dff",
+   "company": "Amazon",
+   "group": "top",
+   "title": "Business Analyst Intern (6 months) - 2027",
+   "location": "Barcelona, Catalonia, ESP",
+   "url": "https://www.amazon.jobs/en/jobs/10563644/business-analyst-intern-6-months-2027",
+   "posted": "September ",
+   "tags": [
+    "other"
+   ],
+   "via": "amazon",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
+  {
    "id": "5dad71a43c8e",
    "company": "Amazon",
    "group": "top",
@@ -394,12 +514,12 @@
    "last_seen": "2026-12-16"
   },
   {
-   "id": "38df528dfcf9",
+   "id": "1299c01b5cc3",
    "company": "Amazon",
    "group": "top",
-   "title": "2027 Software Dev Engineer Intern - Amman, Jordan",
-   "location": "Amman, JOR",
-   "url": "https://www.amazon.jobs/en/jobs/10629217/2027-software-dev-engineer-intern-amman-jordan",
+   "title": "2027 MBA Business Developer Summer Intern, Corporate Business Development (CorpBD)",
+   "location": "Seattle, Washington, USA",
+   "url": "https://www.amazon.jobs/en/jobs/10630537/2027-mba-business-developer-summer-intern-corporate-business-development-corpbd",
    "posted": "December 1",
    "tags": [
     "other"
@@ -3472,7 +3592,7 @@
    ],
    "via": "eightfold",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "39381c978fa8",
@@ -3488,7 +3608,7 @@
    ],
    "via": "eightfold",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "fe5396aecc74",
@@ -3664,7 +3784,7 @@
    "title": "Research Science Intern (PhD)",
    "location": "New York, New York, USA",
    "url": "https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916",
-   "posted": "2026-12-15",
+   "posted": "2026-12-16",
    "tags": [
     "research"
    ],
@@ -4560,21 +4680,6 @@
    "last_seen": "2026-12-16"
   },
   {
-   "id": "66342de37483",
-   "company": "NVISO",
-   "group": "boutique",
-   "title": "Cyber Strategy & Architecture Internship: Incident Readiness Belgium",
-   "location": "",
-   "url": "https://www.nviso.eu/job/cyber-strategy-amp-architecture-internship-incident-readiness",
-   "posted": null,
-   "tags": [
-    "cyber"
-   ],
-   "via": "page_scan",
-   "first_seen": "2026-11-23",
-   "last_seen": "2026-12-16"
-  },
-  {
    "id": "839e2a872c42",
    "company": "NVISO",
    "group": "boutique",
@@ -4928,7 +5033,7 @@
    "title": "Sales Development Representative - Summer 2027 Graduates - LATAM Spanish Speaking",
    "location": "Boston, Massachusetts, USA",
    "url": "https://careers.datadoghq.com/detail/8386199/?gh_jid=8386199",
-   "posted": "2026-12-11",
+   "posted": "2026-12-16",
    "tags": [
     "other"
    ],
@@ -4943,7 +5048,7 @@
    "title": "Sales Development Representative - Summer 2027 Graduates - LATAM Portuguese Speaking",
    "location": "Boston, Massachusetts, USA",
    "url": "https://careers.datadoghq.com/detail/8386590/?gh_jid=8386590",
-   "posted": "2026-12-11",
+   "posted": "2026-12-16",
    "tags": [
     "other"
    ],
@@ -6689,7 +6794,7 @@
    "title": "Sales Development Representative - Summer 2027 Graduates (Denver)",
    "location": "Denver, Colorado, USA",
    "url": "https://careers.datadoghq.com/detail/8285486/?gh_jid=8285486",
-   "posted": "2026-12-11",
+   "posted": "2026-12-16",
    "tags": [
     "other"
    ],
@@ -7113,7 +7218,7 @@
    "title": "Sales Development Representative - Summer 2027 Graduates (Boston)",
    "location": "Boston, Massachusetts, USA",
    "url": "https://careers.datadoghq.com/detail/8287316/?gh_jid=8287316",
-   "posted": "2026-12-11",
+   "posted": "2026-12-16",
    "tags": [
     "other"
    ],
@@ -7392,12 +7497,12 @@
    "last_seen": "2026-12-16"
   },
   {
-   "id": "8189da242597",
+   "id": "c089703b17cc",
    "company": "Stripe",
    "group": "top",
    "title": "PhD Machine Learning Engineer, Intern",
-   "location": "Toronto",
-   "url": "https://stripe.com/jobs/search?gh_jid=8328664",
+   "location": "San Francisco, New York City, Seattle",
+   "url": "https://stripe.com/jobs/search?gh_jid=8328662",
    "posted": "2026-12-15",
    "tags": [
     "research",
@@ -7408,12 +7513,12 @@
    "last_seen": "2026-12-16"
   },
   {
-   "id": "c089703b17cc",
+   "id": "8189da242597",
    "company": "Stripe",
    "group": "top",
    "title": "PhD Machine Learning Engineer, Intern",
-   "location": "San Francisco, New York City, Seattle",
-   "url": "https://stripe.com/jobs/search?gh_jid=8328662",
+   "location": "Toronto",
+   "url": "https://stripe.com/jobs/search?gh_jid=8328664",
    "posted": "2026-12-15",
    "tags": [
     "research",
@@ -7961,21 +8066,6 @@
     "ai"
    ],
    "via": "phenom",
-   "first_seen": "2026-10-28",
-   "last_seen": "2026-12-16"
-  },
-  {
-   "id": "e9f39085fc19",
-   "company": "JPMorgan Chase",
-   "group": "bank",
-   "title": "2027 Machine Learning Center of Excellence - Time Series and Reinforcement Learning (TSRL) - Summer Associate",
-   "location": "New York, NY, United States",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803983",
-   "posted": "2026-10-27",
-   "tags": [
-    "ai"
-   ],
-   "via": "oracle_hcm",
    "first_seen": "2026-10-28",
    "last_seen": "2026-12-16"
   },
@@ -9168,7 +9258,7 @@
    ],
    "via": "eightfold",
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "a56ddb6727b2",
@@ -13317,21 +13407,6 @@
    "last_seen": "2026-12-16"
   },
   {
-   "id": "aa289da47594",
-   "company": "Coinbase",
-   "group": "top",
-   "title": "Internal Audit Analytics Intern",
-   "location": "Hybrid - New York, NY",
-   "url": "https://www.coinbase.com/careers/positions/8221238?gh_jid=8221238",
-   "posted": "2026-10-30",
-   "tags": [
-    "other"
-   ],
-   "via": "greenhouse",
-   "first_seen": "2026-09-22",
-   "last_seen": "2026-12-16"
-  },
-  {
    "id": "f41dbf98b66d",
    "company": "Amazon",
    "group": "top",
@@ -14077,7 +14152,7 @@
    "title": "Research Science Intern (PhD)",
    "location": "New York, New York, USA; Pittsburgh, Pennsylvania, USA",
    "url": "https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657",
-   "posted": "2026-12-11",
+   "posted": "2026-12-16",
    "tags": [
     "research"
    ],
@@ -14147,12 +14222,12 @@
    "last_seen": "2026-12-16"
   },
   {
-   "id": "fbca5d740624",
+   "id": "bb368df55346",
    "company": "Stripe",
    "group": "top",
    "title": "Software Engineer, Intern (Summer)",
-   "location": "Toronto",
-   "url": "https://stripe.com/jobs/search?gh_jid=8130805",
+   "location": "San Francisco, Seattle, New York City",
+   "url": "https://stripe.com/jobs/search?gh_jid=8128745",
    "posted": "2026-12-15",
    "tags": [
     "other"
@@ -14162,12 +14237,12 @@
    "last_seen": "2026-12-16"
   },
   {
-   "id": "bb368df55346",
+   "id": "fbca5d740624",
    "company": "Stripe",
    "group": "top",
    "title": "Software Engineer, Intern (Summer)",
-   "location": "San Francisco, Seattle, New York City",
-   "url": "https://stripe.com/jobs/search?gh_jid=8128745",
+   "location": "Toronto",
+   "url": "https://stripe.com/jobs/search?gh_jid=8130805",
    "posted": "2026-12-15",
    "tags": [
     "other"
@@ -14192,12 +14267,12 @@
    "last_seen": "2026-12-16"
   },
   {
-   "id": "9f85242b0401",
+   "id": "ab593a02bad0",
    "company": "Stripe",
    "group": "top",
    "title": "Software Engineer, Intern",
-   "location": "Singapore",
-   "url": "https://stripe.com/jobs/search?gh_jid=8130883",
+   "location": "London",
+   "url": "https://stripe.com/jobs/search?gh_jid=8130867",
    "posted": "2026-12-15",
    "tags": [
     "other"
@@ -14207,12 +14282,12 @@
    "last_seen": "2026-12-16"
   },
   {
-   "id": "ab593a02bad0",
+   "id": "9f85242b0401",
    "company": "Stripe",
    "group": "top",
    "title": "Software Engineer, Intern",
-   "location": "London",
-   "url": "https://stripe.com/jobs/search?gh_jid=8130867",
+   "location": "Singapore",
+   "url": "https://stripe.com/jobs/search?gh_jid=8130883",
    "posted": "2026-12-15",
    "tags": [
     "other"
@@ -15423,12 +15498,12 @@
    "last_seen": "2026-12-16"
   },
   {
-   "id": "b95efba0a3bd",
+   "id": "245542135c40",
    "company": "Optiver",
    "group": "bank",
    "title": "Software Engineer Internship (2027 Start)",
-   "location": "Amsterdam, North Holland, Netherlands",
-   "url": "https://www.optiver.com/join-us/jobs/8713409002/?gh_jid=8713409002",
+   "location": "London, England, United Kingdom",
+   "url": "https://www.optiver.com/join-us/jobs/8713435002/?gh_jid=8713435002",
    "posted": "2026-12-10",
    "tags": [
     "other"
@@ -15438,12 +15513,12 @@
    "last_seen": "2026-12-16"
   },
   {
-   "id": "245542135c40",
+   "id": "b95efba0a3bd",
    "company": "Optiver",
    "group": "bank",
    "title": "Software Engineer Internship (2027 Start)",
-   "location": "London, England, United Kingdom",
-   "url": "https://www.optiver.com/join-us/jobs/8713435002/?gh_jid=8713435002",
+   "location": "Amsterdam, North Holland, Netherlands",
+   "url": "https://www.optiver.com/join-us/jobs/8713409002/?gh_jid=8713409002",
    "posted": "2026-12-10",
    "tags": [
     "other"
@@ -17625,13 +17700,13 @@
    "last_seen": "2026-12-16"
   },
   {
-   "id": "bd34f5c2790c",
+   "id": "97ef482d0679",
    "company": "Datadog",
    "group": "top",
    "title": "Software Engineering Intern",
-   "location": "Paris, France",
-   "url": "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186",
-   "posted": "2026-12-11",
+   "location": "Madrid, Spain",
+   "url": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161",
+   "posted": "2026-12-16",
    "tags": [
     "other"
    ],
@@ -17640,13 +17715,13 @@
    "last_seen": "2026-12-16"
   },
   {
-   "id": "97ef482d0679",
+   "id": "bd34f5c2790c",
    "company": "Datadog",
    "group": "top",
    "title": "Software Engineering Intern",
-   "location": "Madrid, Spain",
-   "url": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161",
-   "posted": "2026-12-11",
+   "location": "Paris, France",
+   "url": "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186",
+   "posted": "2026-12-16",
    "tags": [
     "other"
    ],
@@ -17661,7 +17736,7 @@
    "title": "Applied Science Intern",
    "location": "Paris, France",
    "url": "https://careers.datadoghq.com/detail/8181440/?gh_jid=8181440",
-   "posted": "2026-12-11",
+   "posted": "2026-12-16",
    "tags": [
     "research"
    ],
@@ -18457,7 +18532,7 @@
    "title": "Anthropic Fellows Program, The Anthropic Institute (Economics & Policy)",
    "location": "London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5183053008",
-   "posted": "2026-12-10",
+   "posted": "2026-12-16",
    "tags": [
     "research"
    ],
@@ -18472,7 +18547,7 @@
    "title": "Anthropic Fellows Program, ML Systems & Reinforcement Learning",
    "location": "London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5183051008",
-   "posted": "2026-12-10",
+   "posted": "2026-12-16",
    "tags": [
     "research",
     "ai"

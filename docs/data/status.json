@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T01:45:43+00:00",
+ "generated_at": "2026-12-16T16:30:54+00:00",
  "sources": [
   {
    "company": "Cisco",
@@ -43,7 +43,7 @@
    "kept": 0,
    "note": "",
    "error": "SourceError: all pages failed: https://fuzzinglabs.com/careers/: HTTPError 404 Client Error: Not Found for url: https://fuzzinglabs.com | https://fuzzinglabs.com/jobs/: HTTPError 404 Client Error: Not Found for url: https://fuzzinglabs.com",
-   "seconds": 3.4
+   "seconds": 3.3
   },
   {
    "company": "Immunefi",
@@ -54,7 +54,7 @@
    "kept": 0,
    "note": "",
    "error": "SourceError: immunefi: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/immunefi/jobs?content=false",
-   "seconds": 0.1
+   "seconds": 0.3
   },
   {
    "company": "Intel",
@@ -65,7 +65,18 @@
    "kept": 0,
    "note": "",
    "error": "SourceError: External: HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs",
-   "seconds": 0.2
+   "seconds": 0.1
+  },
+  {
+   "company": "Intesa Sanpaolo",
+   "group": "bank",
+   "type": "page_scan",
+   "ok": false,
+   "raw": 0,
+   "kept": 0,
+   "note": "",
+   "error": "SourceError: all pages failed: https://jobs.intesasanpaolo.com/: ConnectTimeout HTTPSConnectionPool(host='jobs.intesasanpaolo.com', port=443",
+   "seconds": 40.1
   },
   {
    "company": "Mistral AI",
@@ -76,7 +87,7 @@
    "kept": 0,
    "note": "",
    "error": "SourceError: mistral: HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/mistral?mode=json",
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "company": "NVIDIA",
@@ -88,17 +99,6 @@
    "note": "",
    "error": "SourceError: NVIDIAExternalCareerSite: HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSi",
    "seconds": 0.1
-  },
-  {
-   "company": "Netflix",
-   "group": "top",
-   "type": "eightfold",
-   "ok": false,
-   "raw": 0,
-   "kept": 0,
-   "note": "",
-   "error": "HTTPError: 429 Client Error: TOO MANY REQUESTS for url: https://explore.jobs.netflix.net/api/apply/v2/jobs?domain=netflix.com&query=intern&start=0&num=100&sort_by=relevance",
-   "seconds": 0.2
   },
   {
    "company": "Palo Alto Networks",
@@ -120,7 +120,7 @@
    "kept": 0,
    "note": "",
    "error": "SourceError: xai: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/xai/jobs?content=false",
-   "seconds": 0.0
+   "seconds": 0.1
   },
   {
    "company": "1Password",
@@ -131,36 +131,36 @@
    "kept": 0,
    "note": "ashby slug=1password",
    "error": "",
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "company": "Airbnb",
    "group": "top",
    "type": "greenhouse",
    "ok": true,
-   "raw": 172,
+   "raw": 173,
    "kept": 9,
    "note": "slug=airbnb",
    "error": "",
-   "seconds": 0.0
+   "seconds": 0.1
   },
   {
    "company": "Amazon",
    "group": "top",
    "type": "amazon",
    "ok": true,
-   "raw": 1168,
-   "kept": 502,
+   "raw": 1164,
+   "kept": 504,
    "note": "",
    "error": "",
-   "seconds": 8.8
+   "seconds": 10.1
   },
   {
    "company": "Anthropic",
    "group": "top",
    "type": "greenhouse",
    "ok": true,
-   "raw": 721,
+   "raw": 713,
    "kept": 3,
    "note": "slug=anthropic",
    "error": "",
@@ -171,11 +171,11 @@
    "group": "top",
    "type": "apple",
    "ok": true,
-   "raw": 372,
+   "raw": 371,
    "kept": 25,
    "note": "",
    "error": "",
-   "seconds": 4.7
+   "seconds": 6.4
   },
   {
    "company": "Atredis Partners",
@@ -197,14 +197,14 @@
    "kept": 18,
    "note": "pages_ok=1/1",
    "error": "",
-   "seconds": 1.1
+   "seconds": 0.8
   },
   {
    "company": "Bishop Fox",
    "group": "boutique",
    "type": "greenhouse",
    "ok": true,
-   "raw": 8,
+   "raw": 9,
    "kept": 0,
    "note": "slug=bishopfox",
    "error": "",
@@ -215,11 +215,11 @@
    "group": "top",
    "type": "greenhouse",
    "ok": true,
-   "raw": 277,
+   "raw": 273,
    "kept": 2,
    "note": "slug=brex",
    "error": "",
-   "seconds": 0.0
+   "seconds": 0.1
   },
   {
    "company": "CISPA",
@@ -230,7 +230,7 @@
    "kept": 6,
    "note": "pages_ok=2/2",
    "error": "",
-   "seconds": 1.9
+   "seconds": 2.1
   },
   {
    "company": "Capital One",
@@ -241,7 +241,7 @@
    "kept": 17,
    "note": "site=Capital_One",
    "error": "",
-   "seconds": 13.3
+   "seconds": 14.1
   },
   {
    "company": "Cloudflare",
@@ -252,18 +252,18 @@
    "kept": 7,
    "note": "slug=cloudflare",
    "error": "",
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "company": "Coinbase",
    "group": "top",
    "type": "greenhouse",
    "ok": true,
-   "raw": 226,
-   "kept": 17,
+   "raw": 225,
+   "kept": 16,
    "note": "slug=coinbase",
    "error": "",
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "company": "Cyberhaven",
@@ -274,7 +274,7 @@
    "kept": 0,
    "note": "ashby slug=cyberhaven",
    "error": "",
-   "seconds": 0.5
+   "seconds": 0.2
   },
   {
    "company": "DRW",
@@ -292,22 +292,22 @@
    "group": "top",
    "type": "greenhouse",
    "ok": true,
-   "raw": 789,
+   "raw": 780,
    "kept": 12,
    "note": "slug=databricks",
    "error": "",
-   "seconds": 0.1
+   "seconds": 0.3
   },
   {
    "company": "Datadog",
    "group": "top",
    "type": "greenhouse",
    "ok": true,
-   "raw": 403,
+   "raw": 402,
    "kept": 9,
    "note": "slug=datadog",
    "error": "",
-   "seconds": 1.6
+   "seconds": 0.1
   },
   {
    "company": "Deutsche Bank",
@@ -318,7 +318,7 @@
    "kept": 4,
    "note": "pages_ok=1/1",
    "error": "",
-   "seconds": 0.7
+   "seconds": 0.5
   },
   {
    "company": "Discord",
@@ -329,7 +329,7 @@
    "kept": 0,
    "note": "slug=discord",
    "error": "",
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "company": "Doyensec",
@@ -351,7 +351,7 @@
    "kept": 1,
    "note": "slug=dropbox",
    "error": "",
-   "seconds": 0.0
+   "seconds": 0.1
   },
   {
    "company": "EPFL",
@@ -362,7 +362,7 @@
    "kept": 14,
    "note": "pages_ok=2/2",
    "error": "",
-   "seconds": 4.5
+   "seconds": 3.4
   },
   {
    "company": "ERNW",
@@ -373,7 +373,7 @@
    "kept": 0,
    "note": "pages_ok=1/3 | https://ernw.de/en/company/jobs.html: HTTPError 404 Client Error: Not Found for url: https://ernw.de/en/comp | https://www.ernw.de/en/career.html: HTTPError 404 Client Error: Not Found for url: https://ernw.de/en/care",
    "error": "",
-   "seconds": 1.7
+   "seconds": 2.0
   },
   {
    "company": "ESET",
@@ -384,7 +384,7 @@
    "kept": 0,
    "note": "pages_ok=1/1",
    "error": "",
-   "seconds": 1.1
+   "seconds": 0.3
   },
   {
    "company": "ETH Zurich (D-INFK)",
@@ -395,14 +395,14 @@
    "kept": 3,
    "note": "pages_ok=1/1",
    "error": "",
-   "seconds": 0.6
+   "seconds": 0.8
   },
   {
    "company": "Elastic",
    "group": "top",
    "type": "greenhouse",
    "ok": true,
-   "raw": 302,
+   "raw": 305,
    "kept": 0,
    "note": "slug=elastic",
    "error": "",
@@ -417,7 +417,7 @@
    "kept": 7,
    "note": "slug=figma",
    "error": "",
-   "seconds": 0.0
+   "seconds": 0.1
   },
   {
    "company": "ForAllSecure / Mayhem",
@@ -439,7 +439,7 @@
    "kept": 1,
    "note": "pages_ok=1/1",
    "error": "",
-   "seconds": 0.4
+   "seconds": 0.3
   },
   {
    "company": "GitHub",
@@ -457,7 +457,7 @@
    "group": "top",
    "type": "greenhouse",
    "ok": true,
-   "raw": 236,
+   "raw": 238,
    "kept": 0,
    "note": "slug=gitlab",
    "error": "",
@@ -479,22 +479,22 @@
    "group": "top",
    "type": "google",
    "ok": true,
-   "raw": 382,
+   "raw": 384,
    "kept": 54,
    "note": "",
    "error": "",
-   "seconds": 8.4
+   "seconds": 8.5
   },
   {
    "company": "Google DeepMind",
    "group": "top",
    "type": "google",
    "ok": true,
-   "raw": 29,
+   "raw": 30,
    "kept": 9,
    "note": "",
    "error": "",
-   "seconds": 1.8
+   "seconds": 1.5
   },
   {
    "company": "HSBC",
@@ -505,18 +505,18 @@
    "kept": 1,
    "note": "pages_ok=1/2 | https://mycareer.hsbc.com/en_GB/external/SearchJobs/intern: ConnectionError HTTPSConnectionPool(host='mycareer.hsbc.com', port=443): Max",
    "error": "",
-   "seconds": 0.5
+   "seconds": 0.4
   },
   {
    "company": "HackerOne",
    "group": "boutique",
    "type": "ats_any",
    "ok": true,
-   "raw": 16,
+   "raw": 15,
    "kept": 0,
    "note": "ashby slug=hackerone",
    "error": "",
-   "seconds": 0.4
+   "seconds": 0.2
   },
   {
    "company": "Hudson River Trading",
@@ -534,11 +534,11 @@
    "group": "top",
    "type": "ibm",
    "ok": true,
-   "raw": 107,
-   "kept": 104,
+   "raw": 109,
+   "kept": 105,
    "note": "",
    "error": "",
-   "seconds": 1.1
+   "seconds": 0.6
   },
   {
    "company": "IBM Research",
@@ -556,7 +556,7 @@
    "group": "bank",
    "type": "greenhouse",
    "ok": true,
-   "raw": 138,
+   "raw": 137,
    "kept": 15,
    "note": "slug=imc",
    "error": "",
@@ -571,29 +571,18 @@
    "kept": 0,
    "note": "pages_ok=1/2 | https://includesecurity.com/careers/: HTTPError 404 Client Error: Not Found for url: https://includesecurity",
    "error": "",
-   "seconds": 0.7
-  },
-  {
-   "company": "Intesa Sanpaolo",
-   "group": "bank",
-   "type": "page_scan",
-   "ok": true,
-   "raw": 22,
-   "kept": 0,
-   "note": "pages_ok=1/1",
-   "error": "",
-   "seconds": 1.7
+   "seconds": 0.6
   },
   {
    "company": "JPMorgan Chase",
    "group": "bank",
    "type": "oracle_hcm",
    "ok": true,
-   "raw": 552,
+   "raw": 553,
    "kept": 36,
    "note": "",
    "error": "",
-   "seconds": 5.2
+   "seconds": 5.4
   },
   {
    "company": "Jane Street",
@@ -604,7 +593,7 @@
    "kept": 1,
    "note": "pages_ok=1/1",
    "error": "",
-   "seconds": 0.5
+   "seconds": 0.3
   },
   {
    "company": "Kudelski Security",
@@ -615,7 +604,7 @@
    "kept": 0,
    "note": "pages_ok=1/1",
    "error": "",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "company": "MPI-SP",
@@ -626,7 +615,7 @@
    "kept": 4,
    "note": "pages_ok=1/2 | https://www.mpi-sp.org/career: HTTPError 404 Client Error: Not Found for url: https://www.mpi-sp.org/",
    "error": "",
-   "seconds": 1.1
+   "seconds": 1.3
   },
   {
    "company": "Mandiant / Google Cloud Security",
@@ -648,7 +637,7 @@
    "kept": 2,
    "note": "pages_ok=1/1",
    "error": "",
-   "seconds": 1.4
+   "seconds": 1.6
   },
   {
    "company": "Microsoft Research",
@@ -659,7 +648,7 @@
    "kept": 6,
    "note": "pages_ok=1/2 | https://www.microsoft.com/en-us/research/academic-program/phd-internship/: HTTPError 404 Client Error: Not Found for url: https://www.microsoft.c",
    "error": "",
-   "seconds": 6.8
+   "seconds": 4.6
   },
   {
    "company": "Morgan Stanley",
@@ -670,29 +659,29 @@
    "kept": 0,
    "note": "pages_ok=1/2 | https://www.morganstanley.com/careers/students-graduates: HTTPError 404 Client Error: Not Found for url: https://www.morganstanl",
    "error": "",
-   "seconds": 0.8
+   "seconds": 0.7
   },
   {
    "company": "Mozilla",
    "group": "top",
    "type": "greenhouse",
    "ok": true,
-   "raw": 161,
+   "raw": 158,
    "kept": 0,
    "note": "slug=mozilla",
    "error": "",
-   "seconds": 0.0
+   "seconds": 0.2
   },
   {
    "company": "NCC Group",
    "group": "boutique",
    "type": "pinpoint",
    "ok": true,
-   "raw": 74,
+   "raw": 73,
    "kept": 1,
    "note": "json",
    "error": "",
-   "seconds": 1.5
+   "seconds": 2.0
   },
   {
    "company": "NCC Group (careers page)",
@@ -703,25 +692,36 @@
    "kept": 0,
    "note": "pages_ok=2/2",
    "error": "",
-   "seconds": 7.2
+   "seconds": 7.6
   },
   {
    "company": "NVISO",
    "group": "boutique",
    "type": "page_scan",
    "ok": true,
-   "raw": 9,
-   "kept": 5,
+   "raw": 6,
+   "kept": 4,
    "note": "pages_ok=3/3",
    "error": "",
-   "seconds": 0.6
+   "seconds": 1.3
+  },
+  {
+   "company": "Netflix",
+   "group": "top",
+   "type": "eightfold",
+   "ok": true,
+   "raw": 15,
+   "kept": 3,
+   "note": "",
+   "error": "",
+   "seconds": 0.3
   },
   {
    "company": "Okta",
    "group": "top",
    "type": "greenhouse",
    "ok": true,
-   "raw": 340,
+   "raw": 344,
    "kept": 0,
    "note": "slug=okta",
    "error": "",
@@ -732,18 +732,18 @@
    "group": "top",
    "type": "ashby",
    "ok": true,
-   "raw": 902,
+   "raw": 908,
    "kept": 0,
    "note": "slug=openai",
    "error": "",
-   "seconds": 0.3
+   "seconds": 0.4
   },
   {
    "company": "Optiver",
    "group": "bank",
    "type": "greenhouse",
    "ok": true,
-   "raw": 137,
+   "raw": 134,
    "kept": 18,
    "note": "slug=optiverus",
    "error": "",
@@ -758,14 +758,14 @@
    "kept": 0,
    "note": "pages_ok=2/2",
    "error": "",
-   "seconds": 0.4
+   "seconds": 0.7
   },
   {
    "company": "Palantir",
    "group": "top",
    "type": "lever",
    "ok": true,
-   "raw": 311,
+   "raw": 309,
    "kept": 48,
    "note": "slug=palantir",
    "error": "",
@@ -780,7 +780,7 @@
    "kept": 0,
    "note": "ashby slug=plaid",
    "error": "",
-   "seconds": 0.2
+   "seconds": 0.3
   },
   {
    "company": "Praetorian",
@@ -791,18 +791,18 @@
    "kept": 0,
    "note": "slug=praetorian",
    "error": "",
-   "seconds": 0.0
+   "seconds": 0.1
   },
   {
    "company": "Proton",
    "group": "top",
    "type": "greenhouse",
    "ok": true,
-   "raw": 45,
+   "raw": 44,
    "kept": 0,
    "note": "slug=proton",
    "error": "",
-   "seconds": 0.0
+   "seconds": 0.2
   },
   {
    "company": "Quarkslab",
@@ -813,7 +813,7 @@
    "kept": 0,
    "note": "pages_ok=1/3 | https://www.quarkslab.com/jobs/: HTTPError 404 Client Error: Not Found for url: https://www.quarkslab.c | https://www.quarkslab.com/join-us/: HTTPError 404 Client Error: Not Found for url: https://www.quarkslab.c",
    "error": "",
-   "seconds": 2.3
+   "seconds": 1.6
   },
   {
    "company": "Ramp",
@@ -824,7 +824,7 @@
    "kept": 6,
    "note": "slug=ramp",
    "error": "",
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "company": "Rapid7",
@@ -842,7 +842,7 @@
    "group": "top",
    "type": "greenhouse",
    "ok": true,
-   "raw": 183,
+   "raw": 179,
    "kept": 0,
    "note": "slug=reddit",
    "error": "",
@@ -857,29 +857,29 @@
    "kept": 0,
    "note": "pages_ok=1/1",
    "error": "",
-   "seconds": 0.4
+   "seconds": 0.3
   },
   {
    "company": "Robinhood",
    "group": "top",
    "type": "greenhouse",
    "ok": true,
-   "raw": 186,
+   "raw": 184,
    "kept": 24,
    "note": "slug=robinhood",
    "error": "",
-   "seconds": 0.0
+   "seconds": 0.2
   },
   {
    "company": "Roblox",
    "group": "top",
    "type": "greenhouse",
    "ok": true,
-   "raw": 258,
+   "raw": 257,
    "kept": 12,
    "note": "slug=roblox",
    "error": "",
-   "seconds": 0.0
+   "seconds": 0.4
   },
   {
    "company": "SEC Consult",
@@ -890,18 +890,18 @@
    "kept": 0,
    "note": "pages_ok=1/1",
    "error": "",
-   "seconds": 1.1
+   "seconds": 0.9
   },
   {
    "company": "Salesforce",
    "group": "top",
    "type": "workday",
    "ok": true,
-   "raw": 59,
-   "kept": 0,
+   "raw": 69,
+   "kept": 3,
    "note": "site=External_Career_Site",
    "error": "",
-   "seconds": 2.3
+   "seconds": 2.6
   },
   {
    "company": "Samsara",
@@ -909,10 +909,10 @@
    "type": "greenhouse",
    "ok": true,
    "raw": 304,
-   "kept": 1,
+   "kept": 2,
    "note": "slug=samsara",
    "error": "",
-   "seconds": 0.1
+   "seconds": 0.3
   },
   {
    "company": "Semgrep",
@@ -930,7 +930,7 @@
    "group": "boutique",
    "type": "greenhouse",
    "ok": true,
-   "raw": 175,
+   "raw": 173,
    "kept": 2,
    "note": "slug=sentinellabs",
    "error": "",
@@ -941,7 +941,7 @@
    "group": "top",
    "type": "phenom",
    "ok": true,
-   "raw": 121,
+   "raw": 122,
    "kept": 9,
    "note": "",
    "error": "",
@@ -952,33 +952,33 @@
    "group": "boutique",
    "type": "ats_any",
    "ok": true,
-   "raw": 34,
+   "raw": 35,
    "kept": 0,
    "note": "ashby slug=snyk",
    "error": "",
-   "seconds": 0.5
+   "seconds": 15.9
   },
   {
    "company": "SpaceX",
    "group": "top",
    "type": "greenhouse",
    "ok": true,
-   "raw": 3525,
+   "raw": 3441,
    "kept": 20,
    "note": "slug=spacex",
    "error": "",
-   "seconds": 0.1
+   "seconds": 38.1
   },
   {
    "company": "Stripe",
    "group": "top",
    "type": "greenhouse",
    "ok": true,
-   "raw": 735,
+   "raw": 738,
    "kept": 19,
    "note": "slug=stripe",
    "error": "",
-   "seconds": 0.1
+   "seconds": 0.3
   },
   {
    "company": "Synacktiv",
@@ -1000,18 +1000,18 @@
    "kept": 0,
    "note": "slug=tailscale",
    "error": "",
-   "seconds": 0.0
+   "seconds": 0.2
   },
   {
    "company": "Tenable",
    "group": "boutique",
    "type": "greenhouse",
    "ok": true,
-   "raw": 56,
+   "raw": 55,
    "kept": 0,
    "note": "slug=tenableinc",
    "error": "",
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "company": "Trail of Bits",
@@ -1033,7 +1033,7 @@
    "kept": 1,
    "note": "pages_ok=1/2 | https://jobs.trailofbits.com/: ConnectionError HTTPSConnectionPool(host='jobs.trailofbits.com', port=443): ",
    "error": "",
-   "seconds": 0.4
+   "seconds": 0.3
   },
   {
    "company": "Twilio",
@@ -1044,7 +1044,7 @@
    "kept": 0,
    "note": "slug=twilio",
    "error": "",
-   "seconds": 0.0
+   "seconds": 0.1
   },
   {
    "company": "UBS",
@@ -1055,7 +1055,7 @@
    "kept": 0,
    "note": "pages_ok=1/2 | https://www.ubs.com/global/en/careers/students-graduates.html: HTTPError 403 Client Error: Forbidden for url: https://www.ubs.com/glo",
    "error": "",
-   "seconds": 1.9
+   "seconds": 2.7
   },
   {
    "company": "Uber",
@@ -1066,7 +1066,7 @@
    "kept": 0,
    "note": "pages_ok=1/1",
    "error": "",
-   "seconds": 0.9
+   "seconds": 0.4
   },
   {
    "company": "UniCredit",
@@ -1084,7 +1084,7 @@
    "group": "boutique",
    "type": "greenhouse",
    "ok": true,
-   "raw": 76,
+   "raw": 77,
    "kept": 0,
    "note": "slug=vercel",
    "error": "",
@@ -1095,7 +1095,7 @@
    "group": "bank",
    "type": "greenhouse",
    "ok": true,
-   "raw": 18,
+   "raw": 17,
    "kept": 0,
    "note": "slug=wise",
    "error": "",
@@ -1106,11 +1106,11 @@
    "group": "boutique",
    "type": "greenhouse",
    "ok": true,
-   "raw": 80,
+   "raw": 85,
    "kept": 0,
    "note": "slug=wizinc",
    "error": "",
-   "seconds": 0.0
+   "seconds": 0.2
   },
   {
    "company": "X41 D-Sec",
@@ -1121,7 +1121,7 @@
    "kept": 0,
    "note": "pages_ok=1/1",
    "error": "",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "company": "Zscaler",
@@ -1132,7 +1132,7 @@
    "kept": 0,
    "note": "company=Zscaler",
    "error": "",
-   "seconds": 0.3
+   "seconds": 0.5
   }
  ]
 }
