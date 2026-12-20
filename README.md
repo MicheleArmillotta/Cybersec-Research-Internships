@@ -1,7 +1,7 @@
 # Cybersecurity & Research Internship Tracker
 
 A small tracker that fetches internship postings (cybersecurity / research, plus a few false positives on purpose)
-from ~120 companies every morning and publishes them as a sortable/filterable table on GitHub Pages.
+from ~240 companies (incl. the YC Top 100 of 2026) every morning and publishes them as a sortable/filterable table on GitHub Pages.
 
 - **Site:** https://michelearmillotta.github.io/Cybersec-Research-Internships/
 - **Data:** `docs/data/jobs.json` (postings, with `first_seen` / `last_seen`) and `docs/data/status.json` (per-source health)

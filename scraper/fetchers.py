@@ -656,8 +656,58 @@ def pinpoint(cfg):
     return list(found.values()), "json"
 
 
+def rippling(cfg):
+    """Rippling ATS public board API (ats.rippling.com/<slug>/jobs)."""
+    def one(slug):
+        data = _get(f"https://api.rippling.com/platform/api/ats/v1/board/{slug}/jobs").json()
+        if not isinstance(data, list):
+            raise SourceError("unexpected payload")
+        return data
+    slug, jobs = _first_ok(_aslist(cfg["slug"]), one)
+    found = {}
+    for j in jobs:
+        url = j.get("url")
+        if not url:
+            continue
+        loc = (j.get("workLocation") or {}).get("label", "")
+        dep = (j.get("department") or {}).get("label", "")
+        found.setdefault(url, _post_item(j.get("name"), url, loc, None, dep))
+    return list(found.values()), f"slug={slug}"
+
+
+def gem(cfg):
+    """Gem job boards (jobs.gem.com/<slug>)."""
+    def one(slug):
+        data = _get(f"https://api.gem.com/job_board/v0/{slug}/job_posts/").json()
+        if not isinstance(data, list):
+            raise SourceError("unexpected payload")
+        return data
+    slug, jobs = _first_ok(_aslist(cfg["slug"]), one)
+    out = []
+    for j in jobs:
+        deps = " ".join(d.get("name", "") for d in j.get("departments") or [] if isinstance(d, dict))
+        out.append(_post_item(j.get("title"), j.get("absolute_url"), (j.get("location") or {}).get("name", ""),
+                              (j.get("first_published_at") or "")[:10], f"{deps} {j.get('employment_type', '')}"))
+    return out, f"slug={slug}"
+
+
+def breezy(cfg):
+    """Breezy HR boards expose <slug>.breezy.hr/json."""
+    def one(slug):
+        data = _get(f"https://{slug}.breezy.hr/json").json()
+        if not isinstance(data, list):
+            raise SourceError("unexpected payload")
+        return data
+    slug, jobs = _first_ok(_aslist(cfg["slug"]), one)
+    out = []
+    for j in jobs:
+        out.append(_post_item(j.get("name"), j.get("url"), (j.get("location") or {}).get("name", ""),
+                              (j.get("published_date") or "")[:10], (j.get("type") or {}).get("name", "")))
+    return out, f"slug={slug}"
+
+
 def ats_any(cfg):
-    """cfg['candidates']: list of {"type": "greenhouse"|"lever"|"ashby"|"workable", "slug": "..."}."""
+    """cfg['candidates']: list of {"type": "greenhouse"|"lever"|"ashby"|"workable"|..., "slug": "..."}."""
     errors = []
     for c in cfg["candidates"]:
         try:
@@ -695,4 +745,7 @@ FETCHERS = {
     "ats_any": ats_any,
     "phenom": phenom,
     "pinpoint": pinpoint,
+    "rippling": rippling,
+    "gem": gem,
+    "breezy": breezy,
 }
