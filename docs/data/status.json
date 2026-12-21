@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T11:24:48+00:00",
+ "generated_at": "2026-12-21T13:52:00+00:00",
  "sources": [
   {
    "company": "Cisco",
@@ -10,7 +10,7 @@
    "kept": 0,
    "note": "",
    "error": "SourceError: Cisco_Careers: HTTPError: 429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs",
-   "seconds": 3.5
+   "seconds": 0.1
   },
   {
    "company": "Citi",
@@ -21,7 +21,18 @@
    "kept": 0,
    "note": "",
    "error": "SourceError: 2: HTTPError: 429 Client Error: Too Many Requests for url: https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/2/jobs; Citi: HTTPError: 429 Client Error: Too Many Requests for url: https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/Citi/jobs; External: HTTPError: 429 Client Error: Too Many Requests for u",
-   "seconds": 0.3
+   "seconds": 0.2
+  },
+  {
+   "company": "CrowdStrike",
+   "group": "boutique",
+   "type": "workday",
+   "ok": false,
+   "raw": 0,
+   "kept": 0,
+   "note": "",
+   "error": "SourceError: crowdstrikecareers: HTTPError: 429 Client Error: Too Many Requests for url: https://crowdstrike.wd5.myworkdayjobs.com/wday/cxs/crowdstrike/crowdstrikec",
+   "seconds": 0.1
   },
   {
    "company": "FuzzingLabs",
@@ -32,7 +43,7 @@
    "kept": 0,
    "note": "",
    "error": "SourceError: all pages failed: https://fuzzinglabs.com/careers/: HTTPError 404 Client Error: Not Found for url: https://fuzzinglabs.com | https://fuzzinglabs.com/jobs/: HTTPError 404 Client Error: Not Found for url: https://fuzzinglabs.com",
-   "seconds": 2.1
+   "seconds": 1.5
   },
   {
    "company": "Immunefi",
@@ -43,7 +54,7 @@
    "kept": 0,
    "note": "",
    "error": "SourceError: immunefi: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/immunefi/jobs?content=false",
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "company": "Intel",
@@ -55,6 +66,17 @@
    "note": "",
    "error": "SourceError: External: HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs",
    "seconds": 0.1
+  },
+  {
+   "company": "Kapital Bank",
+   "group": "yc",
+   "type": "page_scan",
+   "ok": false,
+   "raw": 0,
+   "kept": 0,
+   "note": "",
+   "error": "SourceError: all pages failed: https://kapital.com/: HTTPError 403 Client Error: Forbidden for url: https://kapital.com/",
+   "seconds": 0.3
   },
   {
    "company": "Mistral AI",
@@ -87,7 +109,7 @@
    "kept": 0,
    "note": "",
    "error": "SourceError: panwexternalcareers: HTTPError: 429 Client Error: Too Many Requests for url: https://paloaltonetworks.wd5.myworkdayjobs.com/wday/cxs/paloaltonetworks/pa",
-   "seconds": 1.0
+   "seconds": 0.1
   },
   {
    "company": "xAI",
@@ -98,7 +120,7 @@
    "kept": 0,
    "note": "",
    "error": "SourceError: xai: HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/xai/jobs?content=false",
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "company": "1Password",
@@ -112,48 +134,191 @@
    "seconds": 0.1
   },
   {
+   "company": "ARQ",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 40,
+   "kept": 0,
+   "note": "slug=arq",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "AfterQuery",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 41,
+   "kept": 3,
+   "note": "slug=afterquery",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
    "company": "Airbnb",
    "group": "top",
    "type": "greenhouse",
    "ok": true,
-   "raw": 189,
+   "raw": 187,
    "kept": 9,
    "note": "slug=airbnb",
    "error": "",
-   "seconds": 0.1
+   "seconds": 0.0
+  },
+  {
+   "company": "Alpaca",
+   "group": "yc",
+   "type": "greenhouse",
+   "ok": true,
+   "raw": 75,
+   "kept": 0,
+   "note": "slug=alpaca",
+   "error": "",
+   "seconds": 0.0
   },
   {
    "company": "Amazon",
    "group": "top",
    "type": "amazon",
    "ok": true,
-   "raw": 1187,
+   "raw": 1184,
    "kept": 503,
    "note": "",
    "error": "",
-   "seconds": 11.5
+   "seconds": 7.7
+  },
+  {
+   "company": "Angle Health",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 2,
+   "kept": 0,
+   "note": "slug=anglehealth",
+   "error": "",
+   "seconds": 0.0
   },
   {
    "company": "Anthropic",
    "group": "top",
    "type": "greenhouse",
    "ok": true,
-   "raw": 725,
+   "raw": 722,
    "kept": 3,
    "note": "slug=anthropic",
    "error": "",
-   "seconds": 0.2
+   "seconds": 0.1
+  },
+  {
+   "company": "Anyscale",
+   "group": "top",
+   "type": "ashby",
+   "ok": true,
+   "raw": 21,
+   "kept": 0,
+   "note": "slug=anyscale",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Apollo Research",
+   "group": "top",
+   "type": "lever",
+   "ok": true,
+   "raw": 9,
+   "kept": 0,
+   "note": "slug=apolloresearch",
+   "error": "",
+   "seconds": 0.5
   },
   {
    "company": "Apple",
    "group": "top",
    "type": "apple",
    "ok": true,
-   "raw": 345,
-   "kept": 26,
+   "raw": 344,
+   "kept": 25,
    "note": "",
    "error": "",
    "seconds": 4.8
+  },
+  {
+   "company": "Arkose Labs",
+   "group": "boutique",
+   "type": "ashby",
+   "ok": true,
+   "raw": 2,
+   "kept": 0,
+   "note": "slug=arkoselabs",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Aspora",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 0,
+   "kept": 0,
+   "note": "slug=aspora",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "AssemblyAI",
+   "group": "yc",
+   "type": "greenhouse",
+   "ok": true,
+   "raw": 22,
+   "kept": 0,
+   "note": "slug=assemblyai",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Astranis",
+   "group": "yc",
+   "type": "greenhouse",
+   "ok": true,
+   "raw": 142,
+   "kept": 36,
+   "note": "slug=astranis",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Astro Mechanica",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 49,
+   "kept": 8,
+   "note": "slug=astro-mechanica",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Atlas",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 9,
+   "kept": 0,
+   "note": "slug=atlas",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "AtoB",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 9,
+   "kept": 0,
+   "note": "slug=atob",
+   "error": "",
+   "seconds": 0.0
   },
   {
    "company": "Atredis Partners",
@@ -164,7 +329,40 @@
    "kept": 0,
    "note": "pages_ok=2/2",
    "error": "",
-   "seconds": 0.3
+   "seconds": 0.2
+  },
+  {
+   "company": "Atum Works",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 3,
+   "kept": 0,
+   "note": "slug=atumworks",
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "company": "Avoca",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 8,
+   "kept": 0,
+   "note": "slug=avoca",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Axonius",
+   "group": "boutique",
+   "type": "greenhouse",
+   "ok": true,
+   "raw": 22,
+   "kept": 0,
+   "note": "slug=axonius",
+   "error": "",
+   "seconds": 0.0
   },
   {
    "company": "Barclays",
@@ -175,7 +373,29 @@
    "kept": 18,
    "note": "pages_ok=1/1",
    "error": "",
-   "seconds": 0.9
+   "seconds": 0.7
+  },
+  {
+   "company": "Benchling",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 58,
+   "kept": 1,
+   "note": "slug=benchling",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "BioRender",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 17,
+   "kept": 0,
+   "note": "slug=biorender-inc",
+   "error": "",
+   "seconds": 0.1
   },
   {
    "company": "Bishop Fox",
@@ -189,15 +409,92 @@
    "seconds": 0.1
   },
   {
+   "company": "Bitwarden",
+   "group": "boutique",
+   "type": "greenhouse",
+   "ok": true,
+   "raw": 24,
+   "kept": 0,
+   "note": "slug=bitwarden",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Blacksmith",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 16,
+   "kept": 1,
+   "note": "slug=blacksmith",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Bland AI",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 14,
+   "kept": 0,
+   "note": "slug=bland",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Boom Supersonic",
+   "group": "yc",
+   "type": "rippling",
+   "ok": true,
+   "raw": 28,
+   "kept": 6,
+   "note": "slug=boom-supersonic",
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "company": "Breadfast",
+   "group": "yc",
+   "type": "page_scan",
+   "ok": true,
+   "raw": 0,
+   "kept": 0,
+   "note": "pages_ok=1/1",
+   "error": "",
+   "seconds": 0.3
+  },
+  {
+   "company": "Bretton AI",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 5,
+   "kept": 0,
+   "note": "slug=brettonai",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
    "company": "Brex",
    "group": "top",
    "type": "greenhouse",
    "ok": true,
-   "raw": 283,
+   "raw": 278,
    "kept": 2,
    "note": "slug=brex",
    "error": "",
    "seconds": 0.1
+  },
+  {
+   "company": "Bugcrowd",
+   "group": "boutique",
+   "type": "greenhouse",
+   "ok": true,
+   "raw": 15,
+   "kept": 0,
+   "note": "slug=bugcrowd",
+   "error": "",
+   "seconds": 0.0
   },
   {
    "company": "CISPA",
@@ -208,7 +505,40 @@
    "kept": 6,
    "note": "pages_ok=2/2",
    "error": "",
-   "seconds": 2.0
+   "seconds": 1.6
+  },
+  {
+   "company": "Campfire",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 42,
+   "kept": 0,
+   "note": "slug=campfire",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Canary Technologies",
+   "group": "yc",
+   "type": "lever",
+   "ok": true,
+   "raw": 11,
+   "kept": 0,
+   "note": "slug=canarytechnologies",
+   "error": "",
+   "seconds": 1.2
+  },
+  {
+   "company": "Candid Health",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 27,
+   "kept": 0,
+   "note": "slug=candidhealth",
+   "error": "",
+   "seconds": 0.0
   },
   {
    "company": "Capital One",
@@ -219,16 +549,82 @@
    "kept": 15,
    "note": "site=Capital_One",
    "error": "",
-   "seconds": 14.7
+   "seconds": 17.0
+  },
+  {
+   "company": "Censys",
+   "group": "boutique",
+   "type": "greenhouse",
+   "ok": true,
+   "raw": 19,
+   "kept": 0,
+   "note": "slug=censys",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Chainguard",
+   "group": "boutique",
+   "type": "greenhouse",
+   "ok": true,
+   "raw": 95,
+   "kept": 1,
+   "note": "slug=chainguard",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Checkr",
+   "group": "yc",
+   "type": "greenhouse",
+   "ok": true,
+   "raw": 33,
+   "kept": 0,
+   "note": "slug=checkr",
+   "error": "",
+   "seconds": 0.0
   },
   {
    "company": "Cloudflare",
    "group": "top",
    "type": "greenhouse",
    "ok": true,
-   "raw": 560,
+   "raw": 559,
    "kept": 9,
    "note": "slug=cloudflare",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "CoLab",
+   "group": "yc",
+   "type": "greenhouse",
+   "ok": true,
+   "raw": 23,
+   "kept": 0,
+   "note": "slug=colabsoftware",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Coalition",
+   "group": "boutique",
+   "type": "greenhouse",
+   "ok": true,
+   "raw": 34,
+   "kept": 0,
+   "note": "slug=coalition",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Cohere",
+   "group": "top",
+   "type": "ashby",
+   "ok": true,
+   "raw": 136,
+   "kept": 0,
+   "note": "slug=cohere",
    "error": "",
    "seconds": 0.1
   },
@@ -241,18 +637,40 @@
    "kept": 15,
    "note": "slug=coinbase",
    "error": "",
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
-   "company": "CrowdStrike",
+   "company": "Corelight",
    "group": "boutique",
-   "type": "workday",
+   "type": "greenhouse",
    "ok": true,
-   "raw": 40,
-   "kept": 2,
-   "note": "site=crowdstrikecareers",
+   "raw": 13,
+   "kept": 0,
+   "note": "slug=corelight",
    "error": "",
-   "seconds": 1.3
+   "seconds": 0.0
+  },
+  {
+   "company": "Corgi",
+   "group": "yc",
+   "type": "page_scan",
+   "ok": true,
+   "raw": 1,
+   "kept": 1,
+   "note": "pages_ok=1/1",
+   "error": "",
+   "seconds": 0.3
+  },
+  {
+   "company": "Curri",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 33,
+   "kept": 0,
+   "note": "slug=curri",
+   "error": "",
+   "seconds": 0.0
   },
   {
    "company": "Cyberhaven",
@@ -263,7 +681,7 @@
    "kept": 0,
    "note": "ashby slug=cyberhaven",
    "error": "",
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "company": "DRW",
@@ -281,22 +699,55 @@
    "group": "top",
    "type": "greenhouse",
    "ok": true,
-   "raw": 745,
-   "kept": 12,
+   "raw": 741,
+   "kept": 11,
    "note": "slug=databricks",
    "error": "",
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "company": "Datadog",
    "group": "top",
    "type": "greenhouse",
    "ok": true,
-   "raw": 392,
+   "raw": 397,
    "kept": 8,
    "note": "slug=datadog",
    "error": "",
-   "seconds": 0.1
+   "seconds": 0.0
+  },
+  {
+   "company": "David AI",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 24,
+   "kept": 0,
+   "note": "slug=david-ai",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Deel",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 0,
+   "kept": 0,
+   "note": "slug=deel",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Deepgram",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 35,
+   "kept": 0,
+   "note": "slug=deepgram",
+   "error": "",
+   "seconds": 0.0
   },
   {
    "company": "Deutsche Bank",
@@ -307,7 +758,18 @@
    "kept": 4,
    "note": "pages_ok=1/1",
    "error": "",
-   "seconds": 0.5
+   "seconds": 0.3
+  },
+  {
+   "company": "Diode Computers",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 5,
+   "kept": 0,
+   "note": "slug=diode",
+   "error": "",
+   "seconds": 0.1
   },
   {
    "company": "Discord",
@@ -318,7 +780,7 @@
    "kept": 0,
    "note": "slug=discord",
    "error": "",
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "company": "Doyensec",
@@ -329,7 +791,29 @@
    "kept": 0,
    "note": "pages_ok=1/1",
    "error": "",
-   "seconds": 0.2
+   "seconds": 0.3
+  },
+  {
+   "company": "Dragos",
+   "group": "boutique",
+   "type": "greenhouse",
+   "ok": true,
+   "raw": 70,
+   "kept": 0,
+   "note": "slug=dragos",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Drata",
+   "group": "boutique",
+   "type": "ashby",
+   "ok": true,
+   "raw": 5,
+   "kept": 0,
+   "note": "slug=drata",
+   "error": "",
+   "seconds": 0.0
   },
   {
    "company": "Dropbox",
@@ -340,7 +824,7 @@
    "kept": 1,
    "note": "slug=dropbox",
    "error": "",
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "company": "EPFL",
@@ -351,7 +835,7 @@
    "kept": 14,
    "note": "pages_ok=2/2",
    "error": "",
-   "seconds": 2.5
+   "seconds": 4.0
   },
   {
    "company": "ERNW",
@@ -362,7 +846,7 @@
    "kept": 0,
    "note": "pages_ok=1/3 | https://ernw.de/en/company/jobs.html: HTTPError 404 Client Error: Not Found for url: https://ernw.de/en/comp | https://www.ernw.de/en/career.html: HTTPError 404 Client Error: Not Found for url: https://ernw.de/en/care",
    "error": "",
-   "seconds": 1.5
+   "seconds": 1.4
   },
   {
    "company": "ESET",
@@ -373,7 +857,7 @@
    "kept": 0,
    "note": "pages_ok=1/1",
    "error": "",
-   "seconds": 0.2
+   "seconds": 0.1
   },
   {
    "company": "ETH Zurich (D-INFK)",
@@ -384,18 +868,106 @@
    "kept": 3,
    "note": "pages_ok=1/1",
    "error": "",
-   "seconds": 0.6
+   "seconds": 0.4
+  },
+  {
+   "company": "Eight Sleep",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 31,
+   "kept": 4,
+   "note": "slug=eightsleep",
+   "error": "",
+   "seconds": 0.0
   },
   {
    "company": "Elastic",
    "group": "top",
    "type": "greenhouse",
    "ok": true,
-   "raw": 323,
+   "raw": 321,
    "kept": 0,
    "note": "slug=elastic",
    "error": "",
-   "seconds": 0.1
+   "seconds": 0.0
+  },
+  {
+   "company": "ElevenLabs",
+   "group": "top",
+   "type": "ashby",
+   "ok": true,
+   "raw": 84,
+   "kept": 0,
+   "note": "slug=elevenlabs",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Emergent",
+   "group": "yc",
+   "type": "page_scan",
+   "ok": true,
+   "raw": 1,
+   "kept": 0,
+   "note": "pages_ok=1/1",
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "company": "Encord",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 34,
+   "kept": 0,
+   "note": "slug=encord",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Endor Labs",
+   "group": "boutique",
+   "type": "greenhouse",
+   "ok": true,
+   "raw": 37,
+   "kept": 0,
+   "note": "slug=endorlabs",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Exa",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 70,
+   "kept": 1,
+   "note": "slug=exa",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Expel",
+   "group": "boutique",
+   "type": "greenhouse",
+   "ok": true,
+   "raw": 3,
+   "kept": 0,
+   "note": "slug=expel",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Faire",
+   "group": "yc",
+   "type": "greenhouse",
+   "ok": true,
+   "raw": 69,
+   "kept": 0,
+   "note": "slug=faire",
+   "error": "",
+   "seconds": 0.0
   },
   {
    "company": "Figma",
@@ -405,6 +977,50 @@
    "raw": 152,
    "kept": 6,
    "note": "slug=figma",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Figure AI",
+   "group": "top",
+   "type": "greenhouse",
+   "ok": true,
+   "raw": 116,
+   "kept": 11,
+   "note": "slug=figureai",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Firecrawl",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 13,
+   "kept": 0,
+   "note": "slug=firecrawl",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Flexport",
+   "group": "yc",
+   "type": "greenhouse",
+   "ok": true,
+   "raw": 226,
+   "kept": 0,
+   "note": "slug=flexport",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Flock Safety",
+   "group": "yc",
+   "type": "page_scan",
+   "ok": true,
+   "raw": 0,
+   "kept": 0,
+   "note": "pages_ok=1/1",
    "error": "",
    "seconds": 0.1
   },
@@ -428,7 +1044,18 @@
    "kept": 1,
    "note": "pages_ok=1/1",
    "error": "",
-   "seconds": 0.4
+   "seconds": 0.3
+  },
+  {
+   "company": "Giga",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 32,
+   "kept": 0,
+   "note": "slug=gigaml",
+   "error": "",
+   "seconds": 0.0
   },
   {
    "company": "GitHub",
@@ -439,18 +1066,18 @@
    "kept": 0,
    "note": "pages_ok=1/1",
    "error": "",
-   "seconds": 0.8
+   "seconds": 0.5
   },
   {
    "company": "GitLab",
    "group": "top",
    "type": "greenhouse",
    "ok": true,
-   "raw": 228,
+   "raw": 231,
    "kept": 0,
    "note": "slug=gitlab",
    "error": "",
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "company": "Goldman Sachs",
@@ -461,18 +1088,18 @@
    "kept": 2,
    "note": "pages_ok=2/2",
    "error": "",
-   "seconds": 0.7
+   "seconds": 0.4
   },
   {
    "company": "Google",
    "group": "top",
    "type": "google",
    "ok": true,
-   "raw": 381,
-   "kept": 55,
+   "raw": 373,
+   "kept": 54,
    "note": "",
    "error": "",
-   "seconds": 7.4
+   "seconds": 9.3
   },
   {
    "company": "Google DeepMind",
@@ -483,7 +1110,29 @@
    "kept": 9,
    "note": "",
    "error": "",
-   "seconds": 1.2
+   "seconds": 1.5
+  },
+  {
+   "company": "Greptile",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 20,
+   "kept": 0,
+   "note": "slug=greptile",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Gusto",
+   "group": "yc",
+   "type": "greenhouse",
+   "ok": true,
+   "raw": 82,
+   "kept": 2,
+   "note": "slug=gusto",
+   "error": "",
+   "seconds": 0.0
   },
   {
    "company": "HSBC",
@@ -494,18 +1143,95 @@
    "kept": 1,
    "note": "pages_ok=1/2 | https://mycareer.hsbc.com/en_GB/external/SearchJobs/intern: ConnectionError HTTPSConnectionPool(host='mycareer.hsbc.com', port=443): Max",
    "error": "",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "company": "HackerOne",
    "group": "boutique",
    "type": "ats_any",
    "ok": true,
-   "raw": 15,
+   "raw": 13,
    "kept": 0,
    "note": "ashby slug=hackerone",
    "error": "",
-   "seconds": 7.9
+   "seconds": 11.9
+  },
+  {
+   "company": "HappyRobot",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 41,
+   "kept": 1,
+   "note": "slug=happyrobot.ai",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Heart Aerospace",
+   "group": "yc",
+   "type": "greenhouse",
+   "ok": true,
+   "raw": 0,
+   "kept": 0,
+   "note": "slug=heartaerospace",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Helion Energy",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 57,
+   "kept": 2,
+   "note": "slug=helion",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "HiddenLayer",
+   "group": "boutique",
+   "type": "greenhouse",
+   "ok": true,
+   "raw": 20,
+   "kept": 0,
+   "note": "slug=hiddenlayer",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Hightouch",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 1,
+   "kept": 0,
+   "note": "slug=hightouch",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Horizon3.ai",
+   "group": "boutique",
+   "type": "ashby",
+   "ok": true,
+   "raw": 186,
+   "kept": 1,
+   "note": "slug=horizon3ai",
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "company": "Hubble Network",
+   "group": "yc",
+   "type": "greenhouse",
+   "ok": true,
+   "raw": 19,
+   "kept": 0,
+   "note": "slug=hubblenetwork",
+   "error": "",
+   "seconds": 0.0
   },
   {
    "company": "Hudson River Trading",
@@ -519,15 +1245,26 @@
    "seconds": 0.1
   },
   {
+   "company": "Huntress",
+   "group": "boutique",
+   "type": "greenhouse",
+   "ok": true,
+   "raw": 52,
+   "kept": 0,
+   "note": "slug=huntress",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
    "company": "IBM",
    "group": "top",
    "type": "ibm",
    "ok": true,
-   "raw": 111,
-   "kept": 106,
+   "raw": 107,
+   "kept": 105,
    "note": "",
    "error": "",
-   "seconds": 0.4
+   "seconds": 0.6
   },
   {
    "company": "IBM Research",
@@ -538,18 +1275,18 @@
    "kept": 5,
    "note": "pages_ok=2/2",
    "error": "",
-   "seconds": 1.4
+   "seconds": 1.1
   },
   {
    "company": "IMC Trading",
    "group": "bank",
    "type": "greenhouse",
    "ok": true,
-   "raw": 135,
+   "raw": 136,
    "kept": 15,
    "note": "slug=imc",
    "error": "",
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "company": "Include Security",
@@ -560,7 +1297,29 @@
    "kept": 0,
    "note": "pages_ok=1/2 | https://includesecurity.com/careers/: HTTPError 404 Client Error: Not Found for url: https://includesecurity",
    "error": "",
-   "seconds": 0.6
+   "seconds": 0.5
+  },
+  {
+   "company": "Infisical",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 11,
+   "kept": 0,
+   "note": "slug=infisical",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Intelligence",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 5,
+   "kept": 0,
+   "note": "slug=intelligence",
+   "error": "",
+   "seconds": 0.0
   },
   {
    "company": "Intesa Sanpaolo",
@@ -571,18 +1330,40 @@
    "kept": 0,
    "note": "pages_ok=1/1",
    "error": "",
-   "seconds": 1.3
+   "seconds": 1.1
+  },
+  {
+   "company": "Irregular (ex Pattern Labs)",
+   "group": "boutique",
+   "type": "ashby",
+   "ok": true,
+   "raw": 7,
+   "kept": 0,
+   "note": "slug=irregular",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Island",
+   "group": "boutique",
+   "type": "greenhouse",
+   "ok": true,
+   "raw": 23,
+   "kept": 1,
+   "note": "slug=island",
+   "error": "",
+   "seconds": 0.0
   },
   {
    "company": "JPMorgan Chase",
    "group": "bank",
    "type": "oracle_hcm",
    "ok": true,
-   "raw": 557,
-   "kept": 37,
+   "raw": 556,
+   "kept": 38,
    "note": "",
    "error": "",
-   "seconds": 5.5
+   "seconds": 5.7
   },
   {
    "company": "Jane Street",
@@ -593,7 +1374,40 @@
    "kept": 1,
    "note": "pages_ok=1/1",
    "error": "",
-   "seconds": 0.3
+   "seconds": 0.2
+  },
+  {
+   "company": "Juicebox",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 40,
+   "kept": 0,
+   "note": "slug=juicebox",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Jump Trading",
+   "group": "bank",
+   "type": "greenhouse",
+   "ok": true,
+   "raw": 57,
+   "kept": 9,
+   "note": "slug=jumptrading",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Kalshi",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 43,
+   "kept": 0,
+   "note": "slug=kalshi",
+   "error": "",
+   "seconds": 0.0
   },
   {
    "company": "Kudelski Security",
@@ -604,7 +1418,51 @@
    "kept": 0,
    "note": "pages_ok=1/1",
    "error": "",
-   "seconds": 0.6
+   "seconds": 0.5
+  },
+  {
+   "company": "Latent Health",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 24,
+   "kept": 0,
+   "note": "slug=latent",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Ledger",
+   "group": "boutique",
+   "type": "ashby",
+   "ok": true,
+   "raw": 13,
+   "kept": 1,
+   "note": "slug=ledger",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Legora",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 321,
+   "kept": 0,
+   "note": "slug=legora",
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "company": "METR",
+   "group": "top",
+   "type": "lever",
+   "ok": true,
+   "raw": 7,
+   "kept": 0,
+   "note": "slug=metr",
+   "error": "",
+   "seconds": 0.4
   },
   {
    "company": "MPI-SP",
@@ -626,7 +1484,18 @@
    "kept": 0,
    "note": "pages_ok=1/1",
    "error": "",
-   "seconds": 0.4
+   "seconds": 0.3
+  },
+  {
+   "company": "Material Security",
+   "group": "boutique",
+   "type": "ashby",
+   "ok": true,
+   "raw": 7,
+   "kept": 0,
+   "note": "slug=materialsecurity",
+   "error": "",
+   "seconds": 0.0
   },
   {
    "company": "Max Planck (CIS)",
@@ -637,7 +1506,18 @@
    "kept": 2,
    "note": "pages_ok=1/1",
    "error": "",
-   "seconds": 1.1
+   "seconds": 0.9
+  },
+  {
+   "company": "May Mobility",
+   "group": "yc",
+   "type": "greenhouse",
+   "ok": true,
+   "raw": 36,
+   "kept": 0,
+   "note": "slug=maymobility",
+   "error": "",
+   "seconds": 0.0
   },
   {
    "company": "Microsoft Research",
@@ -648,7 +1528,40 @@
    "kept": 8,
    "note": "pages_ok=1/2 | https://www.microsoft.com/en-us/research/academic-program/phd-internship/: HTTPError 404 Client Error: Not Found for url: https://www.microsoft.c",
    "error": "",
-   "seconds": 4.9
+   "seconds": 6.9
+  },
+  {
+   "company": "Mintlify",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 6,
+   "kept": 0,
+   "note": "slug=mintlify",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Modal",
+   "group": "top",
+   "type": "ashby",
+   "ok": true,
+   "raw": 70,
+   "kept": 1,
+   "note": "slug=modal",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Model ML",
+   "group": "yc",
+   "type": "page_scan",
+   "ok": true,
+   "raw": 0,
+   "kept": 0,
+   "note": "pages_ok=1/1",
+   "error": "",
+   "seconds": 0.2
   },
   {
    "company": "Morgan Stanley",
@@ -659,7 +1572,7 @@
    "kept": 0,
    "note": "pages_ok=1/2 | https://www.morganstanley.com/careers/students-graduates: HTTPError 404 Client Error: Not Found for url: https://www.morganstanl",
    "error": "",
-   "seconds": 0.6
+   "seconds": 0.8
   },
   {
    "company": "Mozilla",
@@ -670,18 +1583,18 @@
    "kept": 0,
    "note": "slug=mozilla",
    "error": "",
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "company": "NCC Group",
    "group": "boutique",
    "type": "pinpoint",
    "ok": true,
-   "raw": 70,
+   "raw": 67,
    "kept": 1,
    "note": "json",
    "error": "",
-   "seconds": 1.3
+   "seconds": 1.1
   },
   {
    "company": "NCC Group (careers page)",
@@ -706,6 +1619,17 @@
    "seconds": 0.4
   },
   {
+   "company": "Nabla Bio",
+   "group": "yc",
+   "type": "gem",
+   "ok": true,
+   "raw": 6,
+   "kept": 0,
+   "note": "slug=nabla-bio",
+   "error": "",
+   "seconds": 0.2
+  },
+  {
    "company": "Netflix",
    "group": "top",
    "type": "eightfold",
@@ -714,18 +1638,106 @@
    "kept": 5,
    "note": "",
    "error": "",
-   "seconds": 0.7
+   "seconds": 0.4
+  },
+  {
+   "company": "Netskope",
+   "group": "boutique",
+   "type": "greenhouse",
+   "ok": true,
+   "raw": 130,
+   "kept": 0,
+   "note": "slug=netskope",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Nourish",
+   "group": "yc",
+   "type": "greenhouse",
+   "ok": true,
+   "raw": 85,
+   "kept": 0,
+   "note": "slug=usenourish",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Novig",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 11,
+   "kept": 0,
+   "note": "slug=novig",
+   "error": "",
+   "seconds": 1.0
+  },
+  {
+   "company": "Nozomi Networks",
+   "group": "boutique",
+   "type": "greenhouse",
+   "ok": true,
+   "raw": 25,
+   "kept": 0,
+   "note": "slug=nozominetworks",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Numeral",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 15,
+   "kept": 0,
+   "note": "slug=numeral",
+   "error": "",
+   "seconds": 0.0
   },
   {
    "company": "Okta",
    "group": "top",
    "type": "greenhouse",
    "ok": true,
-   "raw": 331,
+   "raw": 336,
    "kept": 0,
    "note": "slug=okta",
    "error": "",
    "seconds": 0.1
+  },
+  {
+   "company": "Ollama",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 7,
+   "kept": 0,
+   "note": "slug=ollama",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "OneChronos",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 1,
+   "kept": 0,
+   "note": "slug=onechronos",
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "company": "Onebrief",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 53,
+   "kept": 0,
+   "note": "slug=onebrief",
+   "error": "",
+   "seconds": 0.0
   },
   {
    "company": "OpenAI",
@@ -739,15 +1751,37 @@
    "seconds": 0.3
   },
   {
+   "company": "OpenZeppelin",
+   "group": "boutique",
+   "type": "greenhouse",
+   "ok": true,
+   "raw": 9,
+   "kept": 0,
+   "note": "slug=openzeppelin",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
    "company": "Optiver",
    "group": "bank",
    "type": "greenhouse",
    "ok": true,
-   "raw": 131,
+   "raw": 130,
    "kept": 14,
    "note": "slug=optiverus",
    "error": "",
-   "seconds": 0.1
+   "seconds": 0.0
+  },
+  {
+   "company": "Orca Security",
+   "group": "boutique",
+   "type": "greenhouse",
+   "ok": true,
+   "raw": 14,
+   "kept": 0,
+   "note": "slug=orcasecurity",
+   "error": "",
+   "seconds": 0.0
   },
   {
    "company": "OtterSec",
@@ -758,7 +1792,18 @@
    "kept": 0,
    "note": "pages_ok=2/2",
    "error": "",
-   "seconds": 0.6
+   "seconds": 0.4
+  },
+  {
+   "company": "Outset",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 32,
+   "kept": 0,
+   "note": "slug=outset",
+   "error": "",
+   "seconds": 0.1
   },
   {
    "company": "Palantir",
@@ -769,7 +1814,29 @@
    "kept": 48,
    "note": "slug=palantir",
    "error": "",
-   "seconds": 0.6
+   "seconds": 10.4
+  },
+  {
+   "company": "PermitFlow",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 26,
+   "kept": 0,
+   "note": "slug=permitflow",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Perplexity",
+   "group": "top",
+   "type": "ashby",
+   "ok": true,
+   "raw": 151,
+   "kept": 5,
+   "note": "slug=perplexity",
+   "error": "",
+   "seconds": 0.0
   },
   {
    "company": "Plaid",
@@ -783,6 +1850,28 @@
    "seconds": 0.1
   },
   {
+   "company": "Podium",
+   "group": "yc",
+   "type": "greenhouse",
+   "ok": true,
+   "raw": 72,
+   "kept": 2,
+   "note": "slug=podium81",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "PostHog",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 5,
+   "kept": 0,
+   "note": "slug=posthog",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
    "company": "Praetorian",
    "group": "boutique",
    "type": "greenhouse",
@@ -791,7 +1880,7 @@
    "kept": 0,
    "note": "slug=praetorian",
    "error": "",
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "company": "Proton",
@@ -802,7 +1891,29 @@
    "kept": 0,
    "note": "slug=proton",
    "error": "",
-   "seconds": 0.1
+   "seconds": 0.0
+  },
+  {
+   "company": "Pylon",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 12,
+   "kept": 1,
+   "note": "slug=pylon-labs",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Pylon (mortgage)",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 28,
+   "kept": 0,
+   "note": "slug=pylon",
+   "error": "",
+   "seconds": 0.0
   },
   {
    "company": "Quarkslab",
@@ -813,7 +1924,18 @@
    "kept": 0,
    "note": "pages_ok=1/3 | https://www.quarkslab.com/jobs/: HTTPError 404 Client Error: Not Found for url: https://www.quarkslab.c | https://www.quarkslab.com/join-us/: HTTPError 404 Client Error: Not Found for url: https://www.quarkslab.c",
    "error": "",
-   "seconds": 1.5
+   "seconds": 1.0
+  },
+  {
+   "company": "RADAR",
+   "group": "yc",
+   "type": "greenhouse",
+   "ok": true,
+   "raw": 4,
+   "kept": 0,
+   "note": "slug=radar",
+   "error": "",
+   "seconds": 0.0
   },
   {
    "company": "Ramp",
@@ -824,7 +1946,7 @@
    "kept": 5,
    "note": "slug=ramp",
    "error": "",
-   "seconds": 0.2
+   "seconds": 0.3
   },
   {
    "company": "Rapid7",
@@ -835,18 +1957,95 @@
    "kept": 1,
    "note": "pages_ok=2/2",
    "error": "",
-   "seconds": 0.5
+   "seconds": 1.5
+  },
+  {
+   "company": "Recorded Future",
+   "group": "boutique",
+   "type": "greenhouse",
+   "ok": true,
+   "raw": 58,
+   "kept": 0,
+   "note": "slug=recordedfuture",
+   "error": "",
+   "seconds": 0.0
   },
   {
    "company": "Reddit",
    "group": "top",
    "type": "greenhouse",
    "ok": true,
-   "raw": 175,
+   "raw": 176,
    "kept": 0,
    "note": "slug=reddit",
    "error": "",
-   "seconds": 0.1
+   "seconds": 0.0
+  },
+  {
+   "company": "Reducto",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 39,
+   "kept": 0,
+   "note": "slug=reducto",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Redwood Research",
+   "group": "top",
+   "type": "ashby",
+   "ok": true,
+   "raw": 4,
+   "kept": 1,
+   "note": "slug=redwoodresearch",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Remora",
+   "group": "yc",
+   "type": "greenhouse",
+   "ok": true,
+   "raw": 7,
+   "kept": 0,
+   "note": "slug=remoracarbon",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Replit",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 33,
+   "kept": 1,
+   "note": "slug=replit",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Rescale",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 23,
+   "kept": 4,
+   "note": "slug=rescale",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "RevenueCat",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 9,
+   "kept": 0,
+   "note": "slug=revenuecat",
+   "error": "",
+   "seconds": 0.0
   },
   {
    "company": "Revolut",
@@ -857,18 +2056,29 @@
    "kept": 0,
    "note": "pages_ok=1/1",
    "error": "",
-   "seconds": 0.3
+   "seconds": 0.2
+  },
+  {
+   "company": "Rippling",
+   "group": "yc",
+   "type": "rippling",
+   "ok": true,
+   "raw": 428,
+   "kept": 1,
+   "note": "slug=rippling",
+   "error": "",
+   "seconds": 0.6
   },
   {
    "company": "Robinhood",
    "group": "top",
    "type": "greenhouse",
    "ok": true,
-   "raw": 215,
-   "kept": 24,
+   "raw": 214,
+   "kept": 23,
    "note": "slug=robinhood",
    "error": "",
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "company": "Roblox",
@@ -879,7 +2089,7 @@
    "kept": 13,
    "note": "slug=roblox",
    "error": "",
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "company": "SEC Consult",
@@ -890,29 +2100,51 @@
    "kept": 0,
    "note": "pages_ok=1/1",
    "error": "",
-   "seconds": 1.0
+   "seconds": 0.9
   },
   {
    "company": "Salesforce",
    "group": "top",
    "type": "workday",
    "ok": true,
-   "raw": 69,
+   "raw": 70,
    "kept": 1,
    "note": "site=External_Career_Site",
    "error": "",
-   "seconds": 2.4
+   "seconds": 2.8
+  },
+  {
+   "company": "Salient",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 14,
+   "kept": 0,
+   "note": "slug=salient",
+   "error": "",
+   "seconds": 0.1
   },
   {
    "company": "Samsara",
    "group": "top",
    "type": "greenhouse",
    "ok": true,
-   "raw": 312,
+   "raw": 308,
    "kept": 2,
    "note": "slug=samsara",
    "error": "",
-   "seconds": 0.1
+   "seconds": 0.0
+  },
+  {
+   "company": "Scale AI",
+   "group": "top",
+   "type": "greenhouse",
+   "ok": true,
+   "raw": 152,
+   "kept": 9,
+   "note": "slug=scaleai",
+   "error": "",
+   "seconds": 0.0
   },
   {
    "company": "Semgrep",
@@ -923,29 +2155,40 @@
    "kept": 1,
    "note": "slug=semgrep",
    "error": "",
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "company": "SentinelOne",
    "group": "boutique",
    "type": "greenhouse",
    "ok": true,
-   "raw": 164,
+   "raw": 166,
    "kept": 1,
    "note": "slug=sentinellabs",
    "error": "",
    "seconds": 0.1
   },
   {
+   "company": "Slash",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 16,
+   "kept": 0,
+   "note": "slug=slash-financial",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
    "company": "Snowflake",
    "group": "top",
    "type": "phenom",
    "ok": true,
-   "raw": 125,
+   "raw": 124,
    "kept": 9,
    "note": "",
    "error": "",
-   "seconds": 3.3
+   "seconds": 2.7
   },
   {
    "company": "Snyk",
@@ -956,29 +2199,150 @@
    "kept": 0,
    "note": "ashby slug=snyk",
    "error": "",
-   "seconds": 0.3
+   "seconds": 0.4
+  },
+  {
+   "company": "Socket",
+   "group": "boutique",
+   "type": "ashby",
+   "ok": true,
+   "raw": 25,
+   "kept": 1,
+   "note": "slug=socket",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Solugen",
+   "group": "yc",
+   "type": "breezy",
+   "ok": true,
+   "raw": 3,
+   "kept": 1,
+   "note": "slug=solugen",
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "company": "Solve Intelligence",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 19,
+   "kept": 0,
+   "note": "slug=solveintelligence",
+   "error": "",
+   "seconds": 0.0
   },
   {
    "company": "SpaceX",
    "group": "top",
    "type": "greenhouse",
    "ok": true,
-   "raw": 3584,
+   "raw": 3583,
    "kept": 20,
    "note": "slug=spacex",
    "error": "",
-   "seconds": 0.2
+   "seconds": 0.1
+  },
+  {
+   "company": "Speak",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 28,
+   "kept": 0,
+   "note": "slug=speak",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Starcloud",
+   "group": "yc",
+   "type": "rippling",
+   "ok": true,
+   "raw": 0,
+   "kept": 0,
+   "note": "slug=starcloud",
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "company": "Stepful",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 35,
+   "kept": 4,
+   "note": "slug=stepful",
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "company": "Stoke Space",
+   "group": "yc",
+   "type": "greenhouse",
+   "ok": true,
+   "raw": 73,
+   "kept": 9,
+   "note": "slug=stokespacetechnologies",
+   "error": "",
+   "seconds": 0.0
   },
   {
    "company": "Stripe",
    "group": "top",
    "type": "greenhouse",
    "ok": true,
-   "raw": 741,
-   "kept": 20,
+   "raw": 735,
+   "kept": 16,
    "note": "slug=stripe",
    "error": "",
    "seconds": 0.1
+  },
+  {
+   "company": "Substack",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 19,
+   "kept": 0,
+   "note": "slug=substack",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Succinct",
+   "group": "boutique",
+   "type": "ashby",
+   "ok": true,
+   "raw": 1,
+   "kept": 0,
+   "note": "slug=succinct",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Supabase",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 83,
+   "kept": 0,
+   "note": "slug=supabase",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Sygaldry Technologies",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 19,
+   "kept": 3,
+   "note": "slug=sygaldry-technologies",
+   "error": "",
+   "seconds": 0.0
   },
   {
    "company": "Synacktiv",
@@ -989,7 +2353,29 @@
    "kept": 1,
    "note": "pages_ok=1/3 | https://www.synacktiv.com/en/offers: HTTPError 403 Client Error: Forbidden for url: https://www.synacktiv.c | https://www.synacktiv.com/offres: HTTPError 403 Client Error: Forbidden for url: https://www.synacktiv.c",
    "error": "",
-   "seconds": 1.1
+   "seconds": 0.9
+  },
+  {
+   "company": "Sysdig",
+   "group": "boutique",
+   "type": "lever",
+   "ok": true,
+   "raw": 32,
+   "kept": 0,
+   "note": "slug=sysdig",
+   "error": "",
+   "seconds": 0.5
+  },
+  {
+   "company": "TRM Labs",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 80,
+   "kept": 0,
+   "note": "slug=trm-labs",
+   "error": "",
+   "seconds": 0.1
   },
   {
    "company": "Tailscale",
@@ -1000,18 +2386,84 @@
    "kept": 0,
    "note": "slug=tailscale",
    "error": "",
-   "seconds": 0.1
+   "seconds": 0.0
+  },
+  {
+   "company": "Taktile",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 46,
+   "kept": 3,
+   "note": "slug=taktile",
+   "error": "",
+   "seconds": 0.0
   },
   {
    "company": "Tenable",
    "group": "boutique",
    "type": "greenhouse",
    "ok": true,
-   "raw": 53,
+   "raw": 52,
    "kept": 0,
    "note": "slug=tenableinc",
    "error": "",
    "seconds": 0.1
+  },
+  {
+   "company": "Tennr",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 29,
+   "kept": 0,
+   "note": "slug=tennr",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Tines",
+   "group": "boutique",
+   "type": "greenhouse",
+   "ok": true,
+   "raw": 32,
+   "kept": 0,
+   "note": "slug=tines",
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "company": "Together AI",
+   "group": "top",
+   "type": "greenhouse",
+   "ok": true,
+   "raw": 80,
+   "kept": 0,
+   "note": "slug=togetherai",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Torq",
+   "group": "boutique",
+   "type": "greenhouse",
+   "ok": true,
+   "raw": 43,
+   "kept": 0,
+   "note": "slug=torq",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Tractian",
+   "group": "yc",
+   "type": "page_scan",
+   "ok": true,
+   "raw": 17,
+   "kept": 9,
+   "note": "pages_ok=1/1",
+   "error": "",
+   "seconds": 0.5
   },
   {
    "company": "Trail of Bits",
@@ -1033,18 +2485,29 @@
    "kept": 1,
    "note": "pages_ok=1/2 | https://jobs.trailofbits.com/: ConnectionError HTTPSConnectionPool(host='jobs.trailofbits.com', port=443): ",
    "error": "",
-   "seconds": 0.5
+   "seconds": 0.4
   },
   {
    "company": "Twilio",
    "group": "top",
    "type": "greenhouse",
    "ok": true,
-   "raw": 103,
+   "raw": 102,
    "kept": 0,
    "note": "slug=twilio",
    "error": "",
    "seconds": 0.1
+  },
+  {
+   "company": "Two Six Technologies",
+   "group": "boutique",
+   "type": "greenhouse",
+   "ok": true,
+   "raw": 78,
+   "kept": 6,
+   "note": "slug=twosixtechnologies",
+   "error": "",
+   "seconds": 0.0
   },
   {
    "company": "UBS",
@@ -1055,7 +2518,7 @@
    "kept": 0,
    "note": "pages_ok=1/2 | https://www.ubs.com/global/en/careers/students-graduates.html: HTTPError 403 Client Error: Forbidden for url: https://www.ubs.com/glo",
    "error": "",
-   "seconds": 1.7
+   "seconds": 1.3
   },
   {
    "company": "Uber",
@@ -1077,18 +2540,62 @@
    "kept": 1,
    "note": "pages_ok=1/1",
    "error": "",
-   "seconds": 0.8
+   "seconds": 0.6
+  },
+  {
+   "company": "Valkai",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 17,
+   "kept": 0,
+   "note": "slug=valkai",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Vanta",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 39,
+   "kept": 4,
+   "note": "slug=vanta",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Vapi",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 4,
+   "kept": 0,
+   "note": "slug=vapi",
+   "error": "",
+   "seconds": 0.0
   },
   {
    "company": "Vercel",
    "group": "boutique",
    "type": "greenhouse",
    "ok": true,
-   "raw": 82,
+   "raw": 81,
    "kept": 0,
    "note": "slug=vercel",
    "error": "",
-   "seconds": 0.1
+   "seconds": 0.0
+  },
+  {
+   "company": "Whatnot",
+   "group": "yc",
+   "type": "page_scan",
+   "ok": true,
+   "raw": 0,
+   "kept": 0,
+   "note": "pages_ok=1/1",
+   "error": "",
+   "seconds": 0.2
   },
   {
    "company": "Wise",
@@ -1110,7 +2617,7 @@
    "kept": 0,
    "note": "slug=wizinc",
    "error": "",
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "company": "X41 D-Sec",
@@ -1121,7 +2628,40 @@
    "kept": 0,
    "note": "pages_ok=1/1",
    "error": "",
-   "seconds": 0.6
+   "seconds": 0.4
+  },
+  {
+   "company": "Yubico",
+   "group": "boutique",
+   "type": "greenhouse",
+   "ok": true,
+   "raw": 25,
+   "kept": 0,
+   "note": "slug=yubico",
+   "error": "",
+   "seconds": 0.0
+  },
+  {
+   "company": "Zepto",
+   "group": "yc",
+   "type": "page_scan",
+   "ok": true,
+   "raw": 0,
+   "kept": 0,
+   "note": "pages_ok=1/1",
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "company": "Zip",
+   "group": "yc",
+   "type": "ashby",
+   "ok": true,
+   "raw": 110,
+   "kept": 0,
+   "note": "slug=zip",
+   "error": "",
+   "seconds": 0.1
   },
   {
    "company": "Zscaler",
